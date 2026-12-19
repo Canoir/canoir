@@ -1,10 +1,15 @@
-### Hi there 👋
-I am Full-Stack JS, Typescript developer with 8+ years of experiences in Node.js Express.js React Html Css Flutter PostgresSQL, and MongoDB. Participated in more than 30 projects, worked in outboard remote projects, and participated in more than 6 startups. Besides technical skills, I love to learn too.
+### Hi, I'm Amir Hossein Vahedi
 
-- 🔭 I’m currently working on Behtarino Next.js Project
-- 🌱 I’m currently learning Soft Skills & Entrepreneurship
-- 👯 I’m looking to collaborate on Open Source big js and typescript
-- 🤔 I’m looking for Learning New Things
-- 💬 Ask me about anything related to JS, Java, Dart & Flutter and how to ruin your startup :=)
-- 📫 How to reach me: My Email: work.vahedi@gmail.com, Linkedin (Profile) & Whatsapp: +98 902 274 2888
-- ⚡ Fun fact: I have just 20 years old with 8+ years of experiences :)
+Software engineer and independent researcher working on practical AI-native engineering workflows, full-stack systems, and reproducible C++/Python simulations.
+
+#### Selected Public Work
+- **[what-not-when-evolution](https://github.com/Canoir/what-not-when-evolution)**: Open-source C++20/Python simulation suite studying evolutionary ladders and divergence across five physics substrates (Zenodo DOI).
+- **[goldbach-frontier-preprints](https://github.com/Canoir/goldbach-frontier-preprints)**: Three analytic and function-field number theory preprints with C++17 and Python verification suites (Zenodo DOIs).
+
+#### Currently Building & Exploring
+- Practical AI-assisted engineering workflows, spec-driven verification loops, and small open-source developer CLIs.
+- Open-source contributions around developer tooling, testing, and RTL/Persian ergonomics.
+
+#### Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/riazinoir/)
+- [Reddit](https://www.reddit.com/user/Current-List1415/)
