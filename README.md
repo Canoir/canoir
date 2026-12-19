@@ -12,5 +12,6 @@ Software engineer and independent researcher working on practical AI-native engi
 
 #### Elsewhere
 - [LinkedIn](https://www.linkedin.com/in/riazinoir/)
+- [X (@canoir_dev)](https://x.com/canoir_dev)
 - [Reddit](https://www.reddit.com/user/Current-List1415/)
 - [Instagram (Persian)](https://www.instagram.com/work.vahedi/)
