@@ -1,15 +1,16 @@
 ### Hi, I'm Amir Hossein Vahedi
 
-Software engineer and independent researcher working on practical AI-native engineering workflows, full-stack systems, and reproducible C++/Python simulations.
+Software engineer and independent researcher working on practical AI-native engineering workflows, full-stack systems, zero-dependency CLI tools (GitHub + npm), and reproducible C++/Python simulations.
 
 #### Selected Public Work
 
-- **[ai-workflow-starter](https://github.com/Canoir/ai-workflow-starter)**: Zero-dependency Node CLI scaffolding a 3-file AI coding workflow (`AGENTS.md`, plan template, verification checklist).
-- **[what-not-when-evolution](https://github.com/Canoir/what-not-when-evolution)**: Open-source C++20/Python simulation suite studying evolutionary ladders and divergence across five physics substrates (Zenodo DOI).
-- **[goldbach-frontier-preprints](https://github.com/Canoir/goldbach-frontier-preprints)**: Three analytic and function-field number theory preprints with C++17 and Python verification suites (Zenodo DOIs).
+- **[rtl-slide-gen](https://github.com/Canoir/rtl-slide-gen)**: Zero-dependency Node CLI rendering Persian/Arabic/Hebrew RTL and English LTR carousels, LinkedIn PDFs, and X cards via local headless Chrome CDP (`npm` ready: `rtl-slide-gen`).
+- **[ai-workflow-starter](https://github.com/Canoir/ai-workflow-starter)**: Zero-dependency Node CLI scaffolding a 3-file AI coding workflow (`AGENTS.md`, plan template, verification checklist; `npm` ready: `ai-workflow-starter`).
+- **[what-not-when-evolution](https://github.com/Canoir/what-not-when-evolution)**: Open-source C++20/Python simulation suite studying evolutionary ladders and divergence across five pure-physics substrates ([interactive worlds](https://canoir.github.io/what-not-when-evolution/), Zenodo DOI).
+- **[goldbach-frontier-preprints](https://github.com/Canoir/goldbach-frontier-preprints)**: Open-access number theory preprints with C++17/Python verification suites and Lean 4 formalizations (Zenodo DOIs).
 
 #### Currently Building & Exploring
-- Practical AI-assisted engineering workflows, spec-driven verification loops, and small open-source developer CLIs.
+- Practical AI-assisted engineering workflows, spec-driven verification loops, and small `npx`-runnable developer CLIs on npm.js.
 - Open-source contributions around developer tooling, testing, and RTL/Persian ergonomics.
 
 #### Elsewhere
