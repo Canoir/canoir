@@ -9,6 +9,11 @@ Software engineer and independent researcher working on practical AI-native engi
 - **[what-not-when-evolution](https://github.com/Canoir/what-not-when-evolution)**: Open-source C++20/Python simulation suite studying evolutionary ladders and divergence across five pure-physics substrates ([interactive worlds](https://canoir.github.io/what-not-when-evolution/), Zenodo DOI).
 - **[goldbach-frontier-preprints](https://github.com/Canoir/goldbach-frontier-preprints)**: Open-access number theory preprints with C++17/Python verification suites and Lean 4 formalizations (Zenodo DOIs).
 
+#### Open-Source Contributions & Field Notes
+- **[4-Gate AI Verification Loop (Gist)](https://gist.github.com/Canoir/3c1a2977b431e40cb40f62e768e07c3b)**: Short verification checklist for catching false-green coding agent checks.
+- **[mrwogu/promptscript#1016](https://github.com/mrwogu/promptscript/pull/1016)**: Preserved decimal-prefixed workflow steps in the Antigravity formatter (`Fixes #993`).
+- **[Hacker-Valley-Media/Interceptor#385](https://github.com/Hacker-Valley-Media/Interceptor/pull/385)**: Coerced numeric DOM `.value` elements (`<meter>`, `<progress>`) to strings in `safeValue()`.
+
 #### Currently Building & Exploring
 - Practical AI-assisted engineering workflows, spec-driven verification loops, and small `npx`-runnable developer CLIs on npm.js.
 - Open-source contributions around developer tooling, testing, and RTL/Persian ergonomics.
